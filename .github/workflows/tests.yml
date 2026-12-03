@@ -1,3 +1,4 @@
+# CPU-only CI; CUDA/Triton validation is run separately on the Colab GPU.
 name: tests
 on: [push, pull_request]
 jobs:
