@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=68","wheel"]
+build-backend="setuptools.build_meta"
+[project]
+name="paged-flash-attention"
+version="0.1.0"
+requires-python=">=3.10"
+dependencies=["torch>=2.1"]
+[project.optional-dependencies]
+gpu=["triton>=3.0"]
+test=["pytest>=7.4"]
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+testpaths=["tests"]
